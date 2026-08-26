@@ -1,0 +1,4 @@
+Scheme                                   |   V-med   V-p95  V-viol% |   C-med   C-p95  C-viol%
+Shared Policy 1 (mean-min, global)       |    4.72   13.64      2.3 |    4.77   13.52      5.4
+Shared Policy 3 (violation-min, global)  |    7.27    9.47      0.7 |    7.27    9.54      3.9
+Proposed CARS-GW (per-flow, Alg. 1)      |    4.71   13.68      2.6 |    7.51    9.55      3.5

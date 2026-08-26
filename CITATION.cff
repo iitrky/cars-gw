@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "CARS-GW: Context-Aware Adaptive RAT Selection Gateway"
+authors:
+  - name: "Author Name(s) To Be Inserted"
+version: 0.1.0
+date-released: "2026-08-26"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Context-Aware Adaptive RAT Selection for Wireless Multi-Connectivity Gateways: A Bandit-Based Fusion of Delay-Gradient Policies"
+  authors:
+    - name: "Author Name(s) To Be Inserted"
+references:
+  - type: conference-paper
+    title: "Wireless Multi-connectivity Management with Packet-level Delay Gradient Analysis"
+    authors:
+      - name: "A. Sawabe"
+      - name: "Y. Shinohara"
+      - name: "Y. Katsuki"
+      - name: "T. Iwai"
+    collection-title: "2025 IEEE 22nd Consumer Communications & Networking Conference (CCNC)"
+    year: 2025

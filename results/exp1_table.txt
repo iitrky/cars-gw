@@ -1,0 +1,7 @@
+Scheme                             Median      P95   Viol%
+Single-5G-URLLC                      6.67    37.35    31.4
+Single-5G-eMBB                       7.77    23.29    20.5
+Single-WiFi                         11.35    41.57    47.4
+Policy 1 - Expected-Delay Min.       3.69     7.37     2.4
+Policy 3 - Violation-Ratio Min.      3.69     7.48     2.4
+Proposed CARS-GW (UCB Fusion)        3.69     7.38     2.3
